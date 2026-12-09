@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renat1k.github.io/vice-horizon/sitemap.xml
