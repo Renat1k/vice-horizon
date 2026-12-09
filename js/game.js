@@ -3143,10 +3143,10 @@
     const len = Math.hypot(dx, dy);
     if (len < 1) return;
     dx /= len; dy /= len;
-    const marginL = 96 * ui;
+    const marginL = (isTouch ? 96 : 240) * ui;
     const marginR = 96 * ui;
     const marginT = (isTouch ? 232 : 122) * ui;
-    const marginB = 96 * ui;
+    const marginB = (isTouch ? 96 : 120) * ui;
     const txLimit = dx > 0 ? (W / 2 - marginR) / Math.max(dx, 0.001) : (W / 2 - marginL) / Math.max(-dx, 0.001);
     const tyLimit = dy > 0 ? (H / 2 - marginB) / Math.max(dy, 0.001) : (H / 2 - marginT) / Math.max(-dy, 0.001);
     const t = Math.min(txLimit, tyLimit);
