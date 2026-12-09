@@ -58,7 +58,17 @@ assets/img/           gameplay + social preview images
 
 ## Deployment
 
-The site is published with **GitHub Pages** from the `main` branch root. `.nojekyll` keeps the folder structure untouched.
+The live site is published with **GitHub Pages** at
+[https://renat1k.github.io/vice-horizon/](https://renat1k.github.io/vice-horizon/).
+
+`main` holds the source and the `gh-pages` branch holds the deployed static site. To publish changes after committing them:
+
+```bash
+git push origin main
+git push origin main:gh-pages
+```
+
+`.nojekyll` keeps the folder structure untouched.
 
 This is a **single-player browser game**. GitHub Pages provides the public static hosting; there is no multiplayer backend or game server. The only persistence is your best haul in `localStorage`.
 
